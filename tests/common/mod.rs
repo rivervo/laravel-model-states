@@ -6,11 +6,13 @@ use laravel::time::Timestamp;
 use laravel_model_states::{State, StateConfig, Transition, set_default_state};
 use serde::{Deserialize, Serialize};
 
+laravel::db::migrations!(fn migrations = "tests/database/migrations");
+
 pub fn create() -> Application {
     Application::configure()
         .for_testing(env!("CARGO_MANIFEST_DIR"))
         .with_envs([("DATABASE_URL", "sqlite::memory:")])
-        .with_migrations(laravel::db::migrations!("tests/database/migrations"))
+        .with_migrations(migrations())
         .refresh_database()
         .create()
 }

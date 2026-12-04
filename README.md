@@ -17,7 +17,7 @@
 - [Errors](#errors)
 - [Testing](#testing)
 - [Differences from PHP](#differences-from-php)
-- [Not yet ported (planned for 0.2)](#not-yet-ported-planned-for-02)
+- [Not yet ported (planned for a later release)](#not-yet-ported-planned-for-a-later-release)
 - [License](#license)
 
 ## Installation
@@ -26,7 +26,7 @@
 cargo add laravel-model-states
 ```
 
-There is no service provider to register: the PHP provider only publishes the `default_transition` setting, which isn't ported yet (see [below](#not-yet-ported-planned-for-02)). A state column is an ordinary string column, so no migration ships with the package:
+There is no service provider to register: the PHP provider only publishes the `default_transition` setting, which isn't ported yet (see [below](#not-yet-ported-planned-for-a-later-release)). A state column is an ordinary string column, so no migration ships with the package:
 
 ```rust
 table.string("state");
@@ -259,7 +259,7 @@ cargo test
 - `allow_all_transitions` with no states records the `InvalidConfig` error, which the transition methods return, instead of throwing while building the config.
 - Errors name types with Rust's type names.
 
-## Not yet ported (planned for 0.2)
+## Not yet ported (planned for a later release)
 
 - Nullable state columns (`Option<S>`).
 - The `ValidStateRule` validation rule.
