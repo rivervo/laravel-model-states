@@ -1,0 +1,13 @@
+{
+  "ports": "spatie/laravel-model-states",
+  "parity": "partial",
+  "missing": [
+    "Nullable state columns",
+    "ValidStateRule validation rule",
+    "model-states.default_transition setting and custom default transition classes",
+    "Custom StateChanged events (stateChangedEvent())",
+    "State attributes (#[AllowTransition], #[DefaultState], #[IgnoreSameState], #[RegisterState]) and registerStatesFromDirectory",
+    "Dependency injection into transition handle()",
+    "getStates(), getStatesFor() and getDefaultStates() across all state fields of a model"
+  ]
+}
