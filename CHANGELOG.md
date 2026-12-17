@@ -4,7 +4,10 @@ All notable changes to this package are documented here. The format follows [Kee
 
 ## Unreleased
 
-- Supports laravel-rust 0.4: the requirement is now `>=0.3, <1`. Applications on laravel-rust 0.3 keep working.
+## 0.4.0 — 2026-12-17
+
+- Requires laravel-rust 0.4 (no code changes; thanks @MElkmeshi, #1). Applications on laravel-rust 0.3 stay on the previous release.
+- Dependencies updated (`cargo update`): tokio 1.54.2, indexmap 2.15.0, rand 0.10.5, rustls 0.23.49 and others.
 
 ## 0.3.0 — 2026-12-09
 
