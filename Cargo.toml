@@ -21,13 +21,13 @@ postgres = ["laravel-rust/database-postgres"]
 mysql = ["laravel-rust/database-mysql"]
 
 [dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+laravel-rust = { version = ">=0.3, <1", default-features = false, features = ["database"] }
 serde = "1"
 serde_json = "1"
 thiserror = "2"
 
 [dev-dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database", "database-sqlite"] }
+laravel-rust = { version = ">=0.3, <1", default-features = false, features = ["database", "database-sqlite"] }
 serde = { version = "1", features = ["derive"] }
 
 [package.metadata.docs.rs]
